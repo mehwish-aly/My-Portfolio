@@ -1,0 +1,1 @@
+Open index.html in a browser. Project stock photographs are loaded from Unsplash and require an internet connection. The portrait is embedded. The photos are illustrative, not actual project screenshots.
